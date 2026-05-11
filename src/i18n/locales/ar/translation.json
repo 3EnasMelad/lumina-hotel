@@ -1,0 +1,75 @@
+{
+  "nav": {
+    "brand": "لومينا ستاي",
+    "home": "الرئيسية",
+    "offers": "العروض",
+    "findBooking": "البحث عن حجز",
+    "contact": "تواصل معنا",
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "dashboard": "لوحة التحكم"
+  },
+  "theme": {
+    "toggle": "تبديل الوضع",
+    "lang": "English"
+  },
+  "common": {
+    "search": "بحث",
+    "submit": "إرسال",
+    "cancel": "إلغاء",
+    "loading": "جاري التحميل...",
+    "notFound": "غير موجود"
+  },
+  "auth": {
+    "loginTitle": "مرحباً بعودتك",
+    "registerTitle": "إنشاء حساب جديد",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "name": "الاسم الكامل",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "rememberMe": "تذكرني",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "لديك حساب بالفعل؟",
+    "register": "تسجيل جديد",
+    "adminLogin": "دخول المشرفين"
+  },
+  "home": {
+    "heroTitle": "اكتشف إقامتك المثالية",
+    "heroSubtitle": "غرف فاخرة بأجواء هادئة ولحظات لا تُنسى",
+    "searchCheckIn": "تاريخ الوصول",
+    "searchCheckOut": "تاريخ المغادرة",
+    "searchBtn": "ابحث عن الغرف"
+  },
+  "offers": {
+    "title": "عروض خاصة",
+    "perNight": "في الليلة",
+    "bookNow": "احجز الآن",
+    "viewDetails": "عرض التفاصيل"
+  },
+  "findBooking": {
+    "title": "البحث عن حجزك",
+    "confirmationCode": "رمز التأكيد",
+    "lastName": "اسم العائلة للضيف",
+    "searchBtn": "بحث",
+    "bookingDetails": "تفاصيل الحجز",
+    "roomImage": "صورة الغرفة",
+    "checkIn": "تاريخ الوصول",
+    "checkOut": "تاريخ المغادرة",
+    "status": "الحالة",
+    "notFound": "لم يتم العثور على حجز بهذه البيانات"
+  },
+  "contact": {
+    "title": "تواصل معنا",
+    "name": "اسمك",
+    "email": "بريدك الإلكتروني",
+    "message": "رسالتك",
+    "send": "إرسال الرسالة",
+    "success": "تم إرسال الرسالة بنجاح!"
+  },
+  "chatbot": {
+    "greeting": "مرحباً! كيف يمكنني مساعدتك اليوم؟",
+    "placeholder": "اكتب رسالتك...",
+    "confirmRequest": "من فضلك أدخل رمز التأكيد واسم العائلة للبحث عن حجزك.",
+    "notFound": "عذراً، لم نتمكن من العثور على هذا الحجز."
+  }
+}
